@@ -1,0 +1,346 @@
+{
+  "long_term_forecast_ETTh1_96_96_ablfreq_dynamic_Autoformer_ETTh1_ftS_sl96_ll48_pl96_dm512_nh8_el1_dl1_df2048_expand2_dc4_fc1_ebcftode_dtTrue_ablfreq_dynamic_0": {
+    "mse": 0.08393251150846481,
+    "mae": 0.2281266748905182
+  },
+  "long_term_forecast_ETTh1_96_96_ablfreq_fixed_24_168_Autoformer_ETTh1_ftS_sl96_ll48_pl96_dm512_nh8_el1_dl1_df2048_expand2_dc4_fc1_ebcftode_dtTrue_ablfreq_fixed_24_168_0": {
+    "mse": 0.07273765653371811,
+    "mae": 0.21195155382156372
+  },
+  "long_term_forecast_ETTh1_96_96_ablfreq_learnable_only_Autoformer_ETTh1_ftS_sl96_ll48_pl96_dm512_nh8_el1_dl1_df2048_expand2_dc4_fc1_ebcftode_dtTrue_ablfreq_learnable_only_0": {
+    "mse": 0.08656129240989685,
+    "mae": 0.22827984392642975
+  },
+  "long_term_forecast_ETTh1_96_192_ablfreq_dynamic_Autoformer_ETTh1_ftS_sl96_ll48_pl192_dm512_nh8_el1_dl1_df2048_expand2_dc4_fc1_ebcftode_dtTrue_ablfreq_dynamic_0": {
+    "mse": 0.16619367897510529,
+    "mae": 0.32105448842048645
+  },
+  "long_term_forecast_ETTh1_96_192_ablfreq_fixed_24_168_Autoformer_ETTh1_ftS_sl96_ll48_pl192_dm512_nh8_el1_dl1_df2048_expand2_dc4_fc1_ebcftode_dtTrue_ablfreq_fixed_24_168_0": {
+    "mse": 0.11022888869047165,
+    "mae": 0.27002114057540894
+  },
+  "long_term_forecast_ETTh1_96_192_ablfreq_learnable_only_Autoformer_ETTh1_ftS_sl96_ll48_pl192_dm512_nh8_el1_dl1_df2048_expand2_dc4_fc1_ebcftode_dtTrue_ablfreq_learnable_only_0": {
+    "mse": 0.10369714349508286,
+    "mae": 0.2514132857322693
+  },
+  "long_term_forecast_ETTh1_96_336_ablfreq_dynamic_Autoformer_ETTh1_ftS_sl96_ll48_pl336_dm512_nh8_el1_dl1_df2048_expand2_dc4_fc1_ebcftode_dtTrue_ablfreq_dynamic_0": {
+    "mse": 0.09920814633369446,
+    "mae": 0.2513369023799896
+  },
+  "long_term_forecast_ETTh1_96_336_ablfreq_fixed_24_168_Autoformer_ETTh1_ftS_sl96_ll48_pl336_dm512_nh8_el1_dl1_df2048_expand2_dc4_fc1_ebcftode_dtTrue_ablfreq_fixed_24_168_0": {
+    "mse": 0.09504339843988419,
+    "mae": 0.244970440864563
+  },
+  "long_term_forecast_ETTh1_96_336_ablfreq_learnable_only_Autoformer_ETTh1_ftS_sl96_ll48_pl336_dm512_nh8_el1_dl1_df2048_expand2_dc4_fc1_ebcftode_dtTrue_ablfreq_learnable_only_0": {
+    "mse": 0.10041756927967072,
+    "mae": 0.25279495120048523
+  },
+  "long_term_forecast_ETTh2_96_96_ablfreq_dynamic_Autoformer_ETTh2_ftS_sl96_ll48_pl96_dm512_nh8_el1_dl1_df2048_expand2_dc4_fc1_ebcftode_dtTrue_ablfreq_dynamic_0": {
+    "mse": 0.16111692786216736,
+    "mae": 0.31607556343078613
+  },
+  "long_term_forecast_ETTh2_96_96_ablfreq_fixed_24_168_Autoformer_ETTh2_ftS_sl96_ll48_pl96_dm512_nh8_el1_dl1_df2048_expand2_dc4_fc1_ebcftode_dtTrue_ablfreq_fixed_24_168_0": {
+    "mse": 0.16711385548114777,
+    "mae": 0.31938162446022034
+  },
+  "long_term_forecast_ETTh2_96_96_ablfreq_learnable_only_Autoformer_ETTh2_ftS_sl96_ll48_pl96_dm512_nh8_el1_dl1_df2048_expand2_dc4_fc1_ebcftode_dtTrue_ablfreq_learnable_only_0": {
+    "mse": 0.15801136195659637,
+    "mae": 0.3097512423992157
+  },
+  "long_term_forecast_ETTh2_96_192_ablfreq_dynamic_Autoformer_ETTh2_ftS_sl96_ll48_pl192_dm512_nh8_el1_dl1_df2048_expand2_dc4_fc1_ebcftode_dtTrue_ablfreq_dynamic_0": {
+    "mse": 0.30361276865005493,
+    "mae": 0.43060922622680664
+  },
+  "long_term_forecast_ETTh2_96_192_ablfreq_fixed_24_168_Autoformer_ETTh2_ftS_sl96_ll48_pl192_dm512_nh8_el1_dl1_df2048_expand2_dc4_fc1_ebcftode_dtTrue_ablfreq_fixed_24_168_0": {
+    "mse": 0.2001146376132965,
+    "mae": 0.35935088992118835
+  },
+  "long_term_forecast_ETTh2_96_192_ablfreq_learnable_only_Autoformer_ETTh2_ftS_sl96_ll48_pl192_dm512_nh8_el1_dl1_df2048_expand2_dc4_fc1_ebcftode_dtTrue_ablfreq_learnable_only_0": {
+    "mse": 0.212859109044075,
+    "mae": 0.366637259721756
+  },
+  "long_term_forecast_ETTh2_96_336_ablfreq_dynamic_Autoformer_ETTh2_ftS_sl96_ll48_pl336_dm512_nh8_el1_dl1_df2048_expand2_dc4_fc1_ebcftode_dtTrue_ablfreq_dynamic_0": {
+    "mse": 0.26206114888191223,
+    "mae": 0.41446155309677124
+  },
+  "long_term_forecast_ETTh2_96_336_ablfreq_fixed_24_168_Autoformer_ETTh2_ftS_sl96_ll48_pl336_dm512_nh8_el1_dl1_df2048_expand2_dc4_fc1_ebcftode_dtTrue_ablfreq_fixed_24_168_0": {
+    "mse": 0.23405340313911438,
+    "mae": 0.39087721705436707
+  },
+  "long_term_forecast_ETTh2_96_336_ablfreq_learnable_only_Autoformer_ETTh2_ftS_sl96_ll48_pl336_dm512_nh8_el1_dl1_df2048_expand2_dc4_fc1_ebcftode_dtTrue_ablfreq_learnable_only_0": {
+    "mse": 0.2645230293273926,
+    "mae": 0.41976770758628845
+  },
+  "long_term_forecast_ETTm1_96_96_ablfreq_dynamic_Autoformer_ETTm1_ftS_sl96_ll48_pl96_dm512_nh8_el1_dl1_df2048_expand2_dc4_fc1_ebcftode_dtTrue_ablfreq_dynamic_0": {
+    "mse": 0.04579906165599823,
+    "mae": 0.16601280868053436
+  },
+  "long_term_forecast_ETTm1_96_96_ablfreq_fixed_24_168_Autoformer_ETTm1_ftS_sl96_ll48_pl96_dm512_nh8_el1_dl1_df2048_expand2_dc4_fc1_ebcftode_dtTrue_ablfreq_fixed_24_168_0": {
+    "mse": 0.05325930565595627,
+    "mae": 0.18467630445957184
+  },
+  "long_term_forecast_ETTm1_96_96_ablfreq_learnable_only_Autoformer_ETTm1_ftS_sl96_ll48_pl96_dm512_nh8_el1_dl1_df2048_expand2_dc4_fc1_ebcftode_dtTrue_ablfreq_learnable_only_0": {
+    "mse": 0.19016937911510468,
+    "mae": 0.36527517437934875
+  },
+  "long_term_forecast_ETTm1_96_192_ablfreq_dynamic_Autoformer_ETTm1_ftS_sl96_ll48_pl192_dm512_nh8_el1_dl1_df2048_expand2_dc4_fc1_ebcftode_dtTrue_ablfreq_dynamic_0": {
+    "mse": 0.08144643157720566,
+    "mae": 0.227235347032547
+  },
+  "long_term_forecast_ETTm1_96_192_ablfreq_fixed_24_168_Autoformer_ETTm1_ftS_sl96_ll48_pl192_dm512_nh8_el1_dl1_df2048_expand2_dc4_fc1_ebcftode_dtTrue_ablfreq_fixed_24_168_0": {
+    "mse": 0.09590894728899002,
+    "mae": 0.2432422786951065
+  },
+  "long_term_forecast_ETTm1_96_192_ablfreq_learnable_only_Autoformer_ETTm1_ftS_sl96_ll48_pl192_dm512_nh8_el1_dl1_df2048_expand2_dc4_fc1_ebcftode_dtTrue_ablfreq_learnable_only_0": {
+    "mse": 0.1606570929288864,
+    "mae": 0.314637154340744
+  },
+  "long_term_forecast_ETTm1_96_336_ablfreq_dynamic_Autoformer_ETTm1_ftS_sl96_ll48_pl336_dm512_nh8_el1_dl1_df2048_expand2_dc4_fc1_ebcftode_dtTrue_ablfreq_dynamic_0": {
+    "mse": 0.1529541015625,
+    "mae": 0.2990894913673401
+  },
+  "long_term_forecast_ETTm1_96_336_ablfreq_learnable_only_Autoformer_ETTm1_ftS_sl96_ll48_pl336_dm512_nh8_el1_dl1_df2048_expand2_dc4_fc1_ebcftode_dtTrue_ablfreq_learnable_only_0": {
+    "mse": 0.1066734716296196,
+    "mae": 0.2515590488910675
+  },
+  "long_term_forecast_ETTm2_96_96_ablfreq_dynamic_Autoformer_ETTm2_ftS_sl96_ll48_pl96_dm512_nh8_el1_dl1_df2048_expand2_dc4_fc1_ebcftode_dtTrue_ablfreq_dynamic_0": {
+    "mse": 0.11463349312543869,
+    "mae": 0.2621120512485504
+  },
+  "long_term_forecast_ETTm2_96_96_ablfreq_fixed_24_168_Autoformer_ETTm2_ftS_sl96_ll48_pl96_dm512_nh8_el1_dl1_df2048_expand2_dc4_fc1_ebcftode_dtTrue_ablfreq_fixed_24_168_0": {
+    "mse": 0.08648645132780075,
+    "mae": 0.21766427159309387
+  },
+  "long_term_forecast_ETTm2_96_96_ablfreq_learnable_only_Autoformer_ETTm2_ftS_sl96_ll48_pl96_dm512_nh8_el1_dl1_df2048_expand2_dc4_fc1_ebcftode_dtTrue_ablfreq_learnable_only_0": {
+    "mse": 0.15447910130023956,
+    "mae": 0.2977759838104248
+  },
+  "long_term_forecast_ETTm2_96_192_ablfreq_learnable_only_Autoformer_ETTm2_ftS_sl96_ll48_pl192_dm512_nh8_el1_dl1_df2048_expand2_dc4_fc1_ebcftode_dtTrue_ablfreq_learnable_only_0": {
+    "mse": 0.15164805948734283,
+    "mae": 0.30257850885391235
+  },
+  "long_term_forecast_ETTh1_96_96_ablfreq_dynamic_FEDformer_ETTh1_ftS_sl96_ll48_pl96_dm512_nh8_el1_dl1_df2048_expand2_dc4_fc1_ebcftode_dtTrue_ablfreq_dynamic_0": {
+    "mse": 0.07171787321567535,
+    "mae": 0.21031317114830017
+  },
+  "long_term_forecast_ETTh1_96_96_ablfreq_fixed_24_168_FEDformer_ETTh1_ftS_sl96_ll48_pl96_dm512_nh8_el1_dl1_df2048_expand2_dc4_fc1_ebcftode_dtTrue_ablfreq_fixed_24_168_0": {
+    "mse": 0.06106474995613098,
+    "mae": 0.1897912621498108
+  },
+  "long_term_forecast_ETTh1_96_96_ablfreq_learnable_only_FEDformer_ETTh1_ftS_sl96_ll48_pl96_dm512_nh8_el1_dl1_df2048_expand2_dc4_fc1_ebcftode_dtTrue_ablfreq_learnable_only_0": {
+    "mse": 0.06289532780647278,
+    "mae": 0.19174574315547943
+  },
+  "long_term_forecast_ETTh1_96_192_ablfreq_dynamic_FEDformer_ETTh1_ftS_sl96_ll48_pl192_dm512_nh8_el1_dl1_df2048_expand2_dc4_fc1_ebcftode_dtTrue_ablfreq_dynamic_0": {
+    "mse": 0.08931465446949005,
+    "mae": 0.23053289949893951
+  },
+  "long_term_forecast_ETTh1_96_192_ablfreq_fixed_24_168_FEDformer_ETTh1_ftS_sl96_ll48_pl192_dm512_nh8_el1_dl1_df2048_expand2_dc4_fc1_ebcftode_dtTrue_ablfreq_fixed_24_168_0": {
+    "mse": 0.08299880474805832,
+    "mae": 0.22817568480968475
+  },
+  "long_term_forecast_ETTh1_96_192_ablfreq_learnable_only_FEDformer_ETTh1_ftS_sl96_ll48_pl192_dm512_nh8_el1_dl1_df2048_expand2_dc4_fc1_ebcftode_dtTrue_ablfreq_learnable_only_0": {
+    "mse": 0.07969836890697479,
+    "mae": 0.22030161321163177
+  },
+  "long_term_forecast_ETTh1_96_336_ablfreq_dynamic_FEDformer_ETTh1_ftS_sl96_ll48_pl336_dm512_nh8_el1_dl1_df2048_expand2_dc4_fc1_ebcftode_dtTrue_ablfreq_dynamic_0": {
+    "mse": 0.10502766817808151,
+    "mae": 0.2552386522293091
+  },
+  "long_term_forecast_ETTh1_96_336_ablfreq_fixed_24_168_FEDformer_ETTh1_ftS_sl96_ll48_pl336_dm512_nh8_el1_dl1_df2048_expand2_dc4_fc1_ebcftode_dtTrue_ablfreq_fixed_24_168_0": {
+    "mse": 0.09729522466659546,
+    "mae": 0.2453235685825348
+  },
+  "long_term_forecast_ETTh1_96_336_ablfreq_learnable_only_FEDformer_ETTh1_ftS_sl96_ll48_pl336_dm512_nh8_el1_dl1_df2048_expand2_dc4_fc1_ebcftode_dtTrue_ablfreq_learnable_only_0": {
+    "mse": 0.0953272208571434,
+    "mae": 0.24742643535137177
+  },
+  "long_term_forecast_ETTh2_96_96_ablfreq_dynamic_FEDformer_ETTh2_ftS_sl96_ll48_pl96_dm512_nh8_el1_dl1_df2048_expand2_dc4_fc1_ebcftode_dtTrue_ablfreq_dynamic_0": {
+    "mse": 0.14326795935630798,
+    "mae": 0.2954281270503998
+  },
+  "long_term_forecast_ETTh2_96_96_ablfreq_fixed_24_168_FEDformer_ETTh2_ftS_sl96_ll48_pl96_dm512_nh8_el1_dl1_df2048_expand2_dc4_fc1_ebcftode_dtTrue_ablfreq_fixed_24_168_0": {
+    "mse": 0.12690818309783936,
+    "mae": 0.276091068983078
+  },
+  "long_term_forecast_ETTh2_96_96_ablfreq_learnable_only_FEDformer_ETTh2_ftS_sl96_ll48_pl96_dm512_nh8_el1_dl1_df2048_expand2_dc4_fc1_ebcftode_dtTrue_ablfreq_learnable_only_0": {
+    "mse": 0.1276470422744751,
+    "mae": 0.2753228545188904
+  },
+  "long_term_forecast_ETTh2_96_192_ablfreq_dynamic_FEDformer_ETTh2_ftS_sl96_ll48_pl192_dm512_nh8_el1_dl1_df2048_expand2_dc4_fc1_ebcftode_dtTrue_ablfreq_dynamic_0": {
+    "mse": 0.1886591911315918,
+    "mae": 0.3425505459308624
+  },
+  "long_term_forecast_ETTh2_96_192_ablfreq_fixed_24_168_FEDformer_ETTh2_ftS_sl96_ll48_pl192_dm512_nh8_el1_dl1_df2048_expand2_dc4_fc1_ebcftode_dtTrue_ablfreq_fixed_24_168_0": {
+    "mse": 0.17516441643238068,
+    "mae": 0.33030572533607483
+  },
+  "long_term_forecast_ETTh2_96_192_ablfreq_learnable_only_FEDformer_ETTh2_ftS_sl96_ll48_pl192_dm512_nh8_el1_dl1_df2048_expand2_dc4_fc1_ebcftode_dtTrue_ablfreq_learnable_only_0": {
+    "mse": 0.1805354356765747,
+    "mae": 0.33464279770851135
+  },
+  "long_term_forecast_ETTh2_96_336_ablfreq_dynamic_FEDformer_ETTh2_ftS_sl96_ll48_pl336_dm512_nh8_el1_dl1_df2048_expand2_dc4_fc1_ebcftode_dtTrue_ablfreq_dynamic_0": {
+    "mse": 0.2491883784532547,
+    "mae": 0.3998345732688904
+  },
+  "long_term_forecast_ETTh2_96_336_ablfreq_fixed_24_168_FEDformer_ETTh2_ftS_sl96_ll48_pl336_dm512_nh8_el1_dl1_df2048_expand2_dc4_fc1_ebcftode_dtTrue_ablfreq_fixed_24_168_0": {
+    "mse": 0.22889190912246704,
+    "mae": 0.38328778743743896
+  },
+  "long_term_forecast_ETTh2_96_336_ablfreq_learnable_only_FEDformer_ETTh2_ftS_sl96_ll48_pl336_dm512_nh8_el1_dl1_df2048_expand2_dc4_fc1_ebcftode_dtTrue_ablfreq_learnable_only_0": {
+    "mse": 0.22631315886974335,
+    "mae": 0.3812642991542816
+  },
+  "long_term_forecast_ETTm1_96_96_ablfreq_learnable_only_FEDformer_ETTm1_ftS_sl96_ll48_pl96_dm512_nh8_el1_dl1_df2048_expand2_dc4_fc1_ebcftode_dtTrue_ablfreq_learnable_only_0": {
+    "mse": 0.031487416476011276,
+    "mae": 0.1357143074274063
+  },
+  "long_term_forecast_ETTm2_96_96_ablfreq_learnable_only_FEDformer_ETTm2_ftS_sl96_ll48_pl96_dm512_nh8_el1_dl1_df2048_expand2_dc4_fc1_ebcftode_dtTrue_ablfreq_learnable_only_0": {
+    "mse": 0.07538191974163055,
+    "mae": 0.20316794514656067
+  },
+  "long_term_forecast_ETTh1_96_96_ablfreq_dynamic_Transformer_ETTh1_ftS_sl96_ll48_pl96_dm512_nh8_el1_dl1_df2048_expand2_dc4_fc1_ebcftode_dtTrue_ablfreq_dynamic_0": {
+    "mse": 0.06730154156684875,
+    "mae": 0.200890451669693
+  },
+  "long_term_forecast_ETTh1_96_96_ablfreq_fixed_24_168_Transformer_ETTh1_ftS_sl96_ll48_pl96_dm512_nh8_el1_dl1_df2048_expand2_dc4_fc1_ebcftode_dtTrue_ablfreq_fixed_24_168_0": {
+    "mse": 0.07200653105974197,
+    "mae": 0.20855878293514252
+  },
+  "long_term_forecast_ETTh1_96_96_ablfreq_learnable_only_Transformer_ETTh1_ftS_sl96_ll48_pl96_dm512_nh8_el1_dl1_df2048_expand2_dc4_fc1_ebcftode_dtTrue_ablfreq_learnable_only_0": {
+    "mse": 0.0689692422747612,
+    "mae": 0.20730921626091003
+  },
+  "long_term_forecast_ETTh1_96_192_ablfreq_dynamic_Transformer_ETTh1_ftS_sl96_ll48_pl192_dm512_nh8_el1_dl1_df2048_expand2_dc4_fc1_ebcftode_dtTrue_ablfreq_dynamic_0": {
+    "mse": 0.15357418358325958,
+    "mae": 0.3205398619174957
+  },
+  "long_term_forecast_ETTh1_96_192_ablfreq_fixed_24_168_Transformer_ETTh1_ftS_sl96_ll48_pl192_dm512_nh8_el1_dl1_df2048_expand2_dc4_fc1_ebcftode_dtTrue_ablfreq_fixed_24_168_0": {
+    "mse": 0.12872539460659027,
+    "mae": 0.28619688749313354
+  },
+  "long_term_forecast_ETTh1_96_192_ablfreq_learnable_only_Transformer_ETTh1_ftS_sl96_ll48_pl192_dm512_nh8_el1_dl1_df2048_expand2_dc4_fc1_ebcftode_dtTrue_ablfreq_learnable_only_0": {
+    "mse": 0.10782017558813095,
+    "mae": 0.26017969846725464
+  },
+  "long_term_forecast_ETTh1_96_336_ablfreq_dynamic_Transformer_ETTh1_ftS_sl96_ll48_pl336_dm512_nh8_el1_dl1_df2048_expand2_dc4_fc1_ebcftode_dtTrue_ablfreq_dynamic_0": {
+    "mse": 0.14343106746673584,
+    "mae": 0.3062800467014313
+  },
+  "long_term_forecast_ETTh1_96_336_ablfreq_fixed_24_168_Transformer_ETTh1_ftS_sl96_ll48_pl336_dm512_nh8_el1_dl1_df2048_expand2_dc4_fc1_ebcftode_dtTrue_ablfreq_fixed_24_168_0": {
+    "mse": 0.1434120386838913,
+    "mae": 0.3053559362888336
+  },
+  "long_term_forecast_ETTh1_96_336_ablfreq_learnable_only_Transformer_ETTh1_ftS_sl96_ll48_pl336_dm512_nh8_el1_dl1_df2048_expand2_dc4_fc1_ebcftode_dtTrue_ablfreq_learnable_only_0": {
+    "mse": 0.14542558789253235,
+    "mae": 0.3074890077114105
+  },
+  "long_term_forecast_ETTh2_96_96_ablfreq_dynamic_Transformer_ETTh2_ftS_sl96_ll48_pl96_dm512_nh8_el1_dl1_df2048_expand2_dc4_fc1_ebcftode_dtTrue_ablfreq_dynamic_0": {
+    "mse": 0.15505395829677582,
+    "mae": 0.3124557137489319
+  },
+  "long_term_forecast_ETTh2_96_96_ablfreq_fixed_24_168_Transformer_ETTh2_ftS_sl96_ll48_pl96_dm512_nh8_el1_dl1_df2048_expand2_dc4_fc1_ebcftode_dtTrue_ablfreq_fixed_24_168_0": {
+    "mse": 0.13978040218353271,
+    "mae": 0.29750490188598633
+  },
+  "long_term_forecast_ETTh2_96_96_ablfreq_learnable_only_Transformer_ETTh2_ftS_sl96_ll48_pl96_dm512_nh8_el1_dl1_df2048_expand2_dc4_fc1_ebcftode_dtTrue_ablfreq_learnable_only_0": {
+    "mse": 0.13524143397808075,
+    "mae": 0.29185399413108826
+  },
+  "long_term_forecast_ETTh2_96_192_ablfreq_dynamic_Transformer_ETTh2_ftS_sl96_ll48_pl192_dm512_nh8_el1_dl1_df2048_expand2_dc4_fc1_ebcftode_dtTrue_ablfreq_dynamic_0": {
+    "mse": 0.17682713270187378,
+    "mae": 0.33684051036834717
+  },
+  "long_term_forecast_ETTh2_96_192_ablfreq_fixed_24_168_Transformer_ETTh2_ftS_sl96_ll48_pl192_dm512_nh8_el1_dl1_df2048_expand2_dc4_fc1_ebcftode_dtTrue_ablfreq_fixed_24_168_0": {
+    "mse": 0.1656293272972107,
+    "mae": 0.32337847352027893
+  },
+  "long_term_forecast_ETTh2_96_192_ablfreq_learnable_only_Transformer_ETTh2_ftS_sl96_ll48_pl192_dm512_nh8_el1_dl1_df2048_expand2_dc4_fc1_ebcftode_dtTrue_ablfreq_learnable_only_0": {
+    "mse": 0.16688233613967896,
+    "mae": 0.3275051712989807
+  },
+  "long_term_forecast_ETTh2_96_336_ablfreq_dynamic_Transformer_ETTh2_ftS_sl96_ll48_pl336_dm512_nh8_el1_dl1_df2048_expand2_dc4_fc1_ebcftode_dtTrue_ablfreq_dynamic_0": {
+    "mse": 0.24318958818912506,
+    "mae": 0.3974372446537018
+  },
+  "long_term_forecast_ETTh2_96_336_ablfreq_fixed_24_168_Transformer_ETTh2_ftS_sl96_ll48_pl336_dm512_nh8_el1_dl1_df2048_expand2_dc4_fc1_ebcftode_dtTrue_ablfreq_fixed_24_168_0": {
+    "mse": 0.19712328910827637,
+    "mae": 0.35385215282440186
+  },
+  "long_term_forecast_ETTh2_96_336_ablfreq_learnable_only_Transformer_ETTh2_ftS_sl96_ll48_pl336_dm512_nh8_el1_dl1_df2048_expand2_dc4_fc1_ebcftode_dtTrue_ablfreq_learnable_only_0": {
+    "mse": 0.2181103229522705,
+    "mae": 0.3730294108390808
+  },
+  "long_term_forecast_ETTm1_96_96_ablfreq_dynamic_Transformer_ETTm1_ftS_sl96_ll48_pl96_dm512_nh8_el1_dl1_df2048_expand2_dc4_fc1_ebcftode_dtTrue_ablfreq_dynamic_0": {
+    "mse": 0.0461912676692009,
+    "mae": 0.1600359082221985
+  },
+  "long_term_forecast_ETTm1_96_96_ablfreq_fixed_24_168_Transformer_ETTm1_ftS_sl96_ll48_pl96_dm512_nh8_el1_dl1_df2048_expand2_dc4_fc1_ebcftode_dtTrue_ablfreq_fixed_24_168_0": {
+    "mse": 0.04201168939471245,
+    "mae": 0.15372894704341888
+  },
+  "long_term_forecast_ETTm1_96_96_ablfreq_learnable_only_Transformer_ETTm1_ftS_sl96_ll48_pl96_dm512_nh8_el1_dl1_df2048_expand2_dc4_fc1_ebcftode_dtTrue_ablfreq_learnable_only_0": {
+    "mse": 0.04433213919401169,
+    "mae": 0.1585434228181839
+  },
+  "long_term_forecast_ETTm1_96_192_ablfreq_dynamic_Transformer_ETTm1_ftS_sl96_ll48_pl192_dm512_nh8_el1_dl1_df2048_expand2_dc4_fc1_ebcftode_dtTrue_ablfreq_dynamic_0": {
+    "mse": 0.10073255747556686,
+    "mae": 0.24694618582725525
+  },
+  "long_term_forecast_ETTm1_96_192_ablfreq_fixed_24_168_Transformer_ETTm1_ftS_sl96_ll48_pl192_dm512_nh8_el1_dl1_df2048_expand2_dc4_fc1_ebcftode_dtTrue_ablfreq_fixed_24_168_0": {
+    "mse": 0.10072316974401474,
+    "mae": 0.23978500068187714
+  },
+  "long_term_forecast_ETTm1_96_192_ablfreq_learnable_only_Transformer_ETTm1_ftS_sl96_ll48_pl192_dm512_nh8_el1_dl1_df2048_expand2_dc4_fc1_ebcftode_dtTrue_ablfreq_learnable_only_0": {
+    "mse": 0.06444048881530762,
+    "mae": 0.19704802334308624
+  },
+  "long_term_forecast_ETTm1_96_336_ablfreq_dynamic_Transformer_ETTm1_ftS_sl96_ll48_pl336_dm512_nh8_el1_dl1_df2048_expand2_dc4_fc1_ebcftode_dtTrue_ablfreq_dynamic_0": {
+    "mse": 0.14721423387527466,
+    "mae": 0.30792951583862305
+  },
+  "long_term_forecast_ETTm1_96_336_ablfreq_fixed_24_168_Transformer_ETTm1_ftS_sl96_ll48_pl336_dm512_nh8_el1_dl1_df2048_expand2_dc4_fc1_ebcftode_dtTrue_ablfreq_fixed_24_168_0": {
+    "mse": 0.1371130794286728,
+    "mae": 0.2968044877052307
+  },
+  "long_term_forecast_ETTm1_96_336_ablfreq_learnable_only_Transformer_ETTm1_ftS_sl96_ll48_pl336_dm512_nh8_el1_dl1_df2048_expand2_dc4_fc1_ebcftode_dtTrue_ablfreq_learnable_only_0": {
+    "mse": 0.1423441469669342,
+    "mae": 0.30322009325027466
+  },
+  "long_term_forecast_ETTm2_96_96_ablfreq_dynamic_Transformer_ETTm2_ftS_sl96_ll48_pl96_dm512_nh8_el1_dl1_df2048_expand2_dc4_fc1_ebcftode_dtTrue_ablfreq_dynamic_0": {
+    "mse": 0.07049451768398285,
+    "mae": 0.1960362046957016
+  },
+  "long_term_forecast_ETTm2_96_96_ablfreq_fixed_24_168_Transformer_ETTm2_ftS_sl96_ll48_pl96_dm512_nh8_el1_dl1_df2048_expand2_dc4_fc1_ebcftode_dtTrue_ablfreq_fixed_24_168_0": {
+    "mse": 0.0667954832315445,
+    "mae": 0.18908625841140747
+  },
+  "long_term_forecast_ETTm2_96_96_ablfreq_learnable_only_Transformer_ETTm2_ftS_sl96_ll48_pl96_dm512_nh8_el1_dl1_df2048_expand2_dc4_fc1_ebcftode_dtTrue_ablfreq_learnable_only_0": {
+    "mse": 0.0685347318649292,
+    "mae": 0.19069938361644745
+  },
+  "long_term_forecast_ETTm2_96_192_ablfreq_dynamic_Transformer_ETTm2_ftS_sl96_ll48_pl192_dm512_nh8_el1_dl1_df2048_expand2_dc4_fc1_ebcftode_dtTrue_ablfreq_dynamic_0": {
+    "mse": 0.10376447439193726,
+    "mae": 0.24459923803806305
+  },
+  "long_term_forecast_ETTm2_96_192_ablfreq_fixed_24_168_Transformer_ETTm2_ftS_sl96_ll48_pl192_dm512_nh8_el1_dl1_df2048_expand2_dc4_fc1_ebcftode_dtTrue_ablfreq_fixed_24_168_0": {
+    "mse": 0.09953658282756805,
+    "mae": 0.23879095911979675
+  },
+  "long_term_forecast_ETTm2_96_192_ablfreq_learnable_only_Transformer_ETTm2_ftS_sl96_ll48_pl192_dm512_nh8_el1_dl1_df2048_expand2_dc4_fc1_ebcftode_dtTrue_ablfreq_learnable_only_0": {
+    "mse": 0.10636856406927109,
+    "mae": 0.24600955843925476
+  },
+  "long_term_forecast_ETTm2_96_336_ablfreq_dynamic_Transformer_ETTm2_ftS_sl96_ll48_pl336_dm512_nh8_el1_dl1_df2048_expand2_dc4_fc1_ebcftode_dtTrue_ablfreq_dynamic_0": {
+    "mse": 0.12734217941761017,
+    "mae": 0.281233012676239
+  },
+  "long_term_forecast_ETTm2_96_336_ablfreq_fixed_24_168_Transformer_ETTm2_ftS_sl96_ll48_pl336_dm512_nh8_el1_dl1_df2048_expand2_dc4_fc1_ebcftode_dtTrue_ablfreq_fixed_24_168_0": {
+    "mse": 0.12270704656839371,
+    "mae": 0.27428171038627625
+  },
+  "long_term_forecast_ETTm2_96_336_ablfreq_learnable_only_Transformer_ETTm2_ftS_sl96_ll48_pl336_dm512_nh8_el1_dl1_df2048_expand2_dc4_fc1_ebcftode_dtTrue_ablfreq_learnable_only_0": {
+    "mse": 0.1353166550397873,
+    "mae": 0.29192259907722473
+  }
+}

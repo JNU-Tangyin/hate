@@ -1,0 +1,111 @@
+{
+  "classification": {
+    "EthanolConcentration": {
+      "timeF": {
+        "desc": "TimeFeature (baseline)",
+        "accuracy": 0.2814
+      },
+      "cftode": {
+        "desc": "HATE (ours)",
+        "accuracy": 0.3004
+      },
+      "delta": 0.019
+    },
+    "FaceDetection": {
+      "timeF": {
+        "desc": "TimeFeature (baseline)",
+        "accuracy": 0.6853
+      },
+      "cftode": {
+        "desc": "HATE (ours)",
+        "accuracy": 0.6722
+      },
+      "delta": -0.0131
+    },
+    "Heartbeat": {
+      "timeF": {
+        "desc": "TimeFeature (baseline)",
+        "accuracy": 0.7756
+      },
+      "cftode": {
+        "desc": "HATE (ours)",
+        "accuracy": 0.8
+      },
+      "delta": 0.0244
+    },
+    "JapaneseVowels": {
+      "timeF": {
+        "desc": "TimeFeature (baseline)",
+        "accuracy": 0.9784
+      },
+      "cftode": {
+        "desc": "HATE (ours)",
+        "accuracy": 0.9811
+      },
+      "delta": 0.0027
+    },
+    "PEMS-SF": {
+      "timeF": {
+        "desc": "TimeFeature (baseline)",
+        "accuracy": 0.8728
+      },
+      "cftode": {
+        "desc": "HATE (ours)",
+        "accuracy": 0.8728
+      },
+      "delta": 0.0
+    },
+    "avg_timeF": 0.7187,
+    "avg_cftode": 0.7253
+  },
+  "anomaly_detection": {
+    "SMD": {
+      "timeF": {
+        "desc": "TimeFeature (baseline)",
+        "f1": 0.8415,
+        "precision": 0.8781,
+        "recall": 0.8079
+      },
+      "cftode": {
+        "desc": "HATE (ours)",
+        "f1": 0.8445,
+        "precision": 0.8797,
+        "recall": 0.8121
+      },
+      "delta_f1": 0.003
+    },
+    "MSL": {
+      "timeF": {
+        "desc": "TimeFeature (baseline)",
+        "f1": 0.6803,
+        "precision": 0.5229,
+        "recall": 0.9803
+      },
+      "cftode": {
+        "desc": "HATE (ours)",
+        "f1": 0.6763,
+        "precision": 0.5187,
+        "recall": 0.9802
+      },
+      "delta_f1": -0.004
+    },
+    "SMAP": {
+      "timeF": {
+        "desc": "TimeFeature (baseline)",
+        "f1": 0.697,
+        "precision": 0.539,
+        "recall": 0.9859
+      },
+      "cftode": {
+        "desc": "HATE (ours)",
+        "f1": 0.6983,
+        "precision": 0.5405,
+        "recall": 0.986
+      },
+      "delta_f1": 0.0013
+    },
+    "avg_timeF": 0.7396,
+    "avg_cftode": 0.7397
+  },
+  "generated_at": "2026-05-05T18:14:42.530444"
+}

@@ -216,3 +216,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# dataset can be download from https://github.com/thuml/Time-Series-Library
+dataset/

@@ -1,0 +1,29 @@
+{
+  "ETTm2": {
+    "length": 69680,
+    "std": 9.831361892577666,
+    "skewness": -0.08262214661042558,
+    "dominant_freq": 1.4351320321469575e-05,
+    "spectral_entropy": 4.45597105050689,
+    "high_freq_ratio": 0.007977246594924098,
+    "volatility": 3273502418.076836
+  },
+  "Traffic": {
+    "length": 17544,
+    "std": 0.02948101418485697,
+    "skewness": 0.646577346521815,
+    "dominant_freq": 0.041666666666666664,
+    "spectral_entropy": 3.246796809777148,
+    "high_freq_ratio": 0.024430335016451036,
+    "volatility": 484632.30783944955
+  },
+  "Weather": {
+    "length": 52696,
+    "std": 9.207062052890173,
+    "skewness": -0.40239878851967786,
+    "dominant_freq": 9.488386215272506e-05,
+    "spectral_entropy": 4.043162196723223,
+    "high_freq_ratio": 4.0503909735819623e-05,
+    "volatility": 0.00010181304895045943
+  }
+}

@@ -1,0 +1,402 @@
+{
+  "classification": {
+    "classification_UEA_EthanolConcentration_Transformer_UEA_ftM_sl1751_ll48_pl0_dm128_nh8_el2_dl1_df256_expand2_dc4_fc1_ebtimeF_dtTrue_timeF_cls_0": {
+      "accuracy": 0.2737642585551331
+    },
+    "classification_UEA_EthanolConcentration_Transformer_UEA_ftM_sl1751_ll48_pl0_dm128_nh8_el2_dl1_df256_expand2_dc4_fc1_ebcftode_dtTrue_cftode_cls_0": {
+      "accuracy": 0.27756653992395436
+    },
+    "classification_UEA_FaceDetection_Transformer_UEA_ftM_sl62_ll48_pl0_dm128_nh8_el2_dl1_df256_expand2_dc4_fc1_ebtimeF_dtTrue_timeF_cls_0": {
+      "accuracy": 0.6725312145289444
+    },
+    "classification_UEA_FaceDetection_Transformer_UEA_ftM_sl62_ll48_pl0_dm128_nh8_el2_dl1_df256_expand2_dc4_fc1_ebcftode_dtTrue_cftode_cls_0": {
+      "accuracy": 0.6603291713961408
+    },
+    "classification_UEA_Heartbeat_Transformer_UEA_ftM_sl405_ll48_pl0_dm128_nh8_el2_dl1_df256_expand2_dc4_fc1_ebtimeF_dtTrue_timeF_cls_0": {
+      "accuracy": 0.7707317073170732
+    },
+    "classification_UEA_Heartbeat_Transformer_UEA_ftM_sl405_ll48_pl0_dm128_nh8_el2_dl1_df256_expand2_dc4_fc1_ebcftode_dtTrue_cftode_cls_0": {
+      "accuracy": 0.7853658536585366
+    },
+    "classification_UEA_JapaneseVowels_Transformer_UEA_ftM_sl29_ll48_pl0_dm128_nh8_el2_dl1_df256_expand2_dc4_fc1_ebtimeF_dtTrue_timeF_cls_0": {
+      "accuracy": 0.972972972972973
+    },
+    "classification_UEA_JapaneseVowels_Transformer_UEA_ftM_sl29_ll48_pl0_dm128_nh8_el2_dl1_df256_expand2_dc4_fc1_ebcftode_dtTrue_cftode_cls_0": {
+      "accuracy": 0.972972972972973
+    },
+    "classification_UEA_PEMS-SF_Transformer_UEA_ftM_sl144_ll48_pl0_dm128_nh8_el2_dl1_df256_expand2_dc4_fc1_ebtimeF_dtTrue_timeF_cls_0": {
+      "accuracy": 0.8265895953757225
+    },
+    "classification_UEA_PEMS-SF_Transformer_UEA_ftM_sl144_ll48_pl0_dm128_nh8_el2_dl1_df256_expand2_dc4_fc1_ebcftode_dtTrue_cftode_cls_0": {
+      "accuracy": 0.8554913294797688
+    },
+    "classification_UEA_EthanolConcentration_Autoformer_UEA_ftM_sl1751_ll48_pl0_dm128_nh8_el2_dl1_df256_expand2_dc4_fc1_ebtimeF_dtTrue_timeF_cls_0": {
+      "accuracy": 0.26996197718631176
+    },
+    "classification_UEA_EthanolConcentration_Autoformer_UEA_ftM_sl1751_ll48_pl0_dm128_nh8_el2_dl1_df256_expand2_dc4_fc1_ebcftode_dtTrue_cftode_cls_0": {
+      "accuracy": 0.2623574144486692
+    },
+    "classification_UEA_FaceDetection_Autoformer_UEA_ftM_sl62_ll48_pl0_dm128_nh8_el2_dl1_df256_expand2_dc4_fc1_ebtimeF_dtTrue_timeF_cls_0": {
+      "accuracy": 0.6132236095346197
+    },
+    "classification_UEA_FaceDetection_Autoformer_UEA_ftM_sl62_ll48_pl0_dm128_nh8_el2_dl1_df256_expand2_dc4_fc1_ebcftode_dtTrue_cftode_cls_0": {
+      "accuracy": 0.6177639046538025
+    },
+    "classification_UEA_Heartbeat_Autoformer_UEA_ftM_sl405_ll48_pl0_dm128_nh8_el2_dl1_df256_expand2_dc4_fc1_ebtimeF_dtTrue_timeF_cls_0": {
+      "accuracy": 0.7219512195121951
+    },
+    "classification_UEA_Heartbeat_Autoformer_UEA_ftM_sl405_ll48_pl0_dm128_nh8_el2_dl1_df256_expand2_dc4_fc1_ebcftode_dtTrue_cftode_cls_0": {
+      "accuracy": 0.7219512195121951
+    },
+    "classification_UEA_JapaneseVowels_Autoformer_UEA_ftM_sl29_ll48_pl0_dm128_nh8_el2_dl1_df256_expand2_dc4_fc1_ebtimeF_dtTrue_timeF_cls_0": {
+      "accuracy": 0.9648648648648649
+    },
+    "classification_UEA_JapaneseVowels_Autoformer_UEA_ftM_sl29_ll48_pl0_dm128_nh8_el2_dl1_df256_expand2_dc4_fc1_ebcftode_dtTrue_cftode_cls_0": {
+      "accuracy": 0.981081081081081
+    },
+    "classification_UEA_PEMS-SF_Autoformer_UEA_ftM_sl144_ll48_pl0_dm128_nh8_el2_dl1_df256_expand2_dc4_fc1_ebtimeF_dtTrue_timeF_cls_0": {
+      "accuracy": 0.791907514450867
+    },
+    "classification_UEA_PEMS-SF_Autoformer_UEA_ftM_sl144_ll48_pl0_dm128_nh8_el2_dl1_df256_expand2_dc4_fc1_ebcftode_dtTrue_cftode_cls_0": {
+      "accuracy": 0.7803468208092486
+    },
+    "classification_UEA_EthanolConcentration_FEDformer_UEA_ftM_sl1751_ll48_pl0_dm128_nh8_el2_dl1_df256_expand2_dc4_fc1_ebtimeF_dtTrue_timeF_cls_0": {
+      "accuracy": 0.26996197718631176
+    },
+    "classification_UEA_EthanolConcentration_FEDformer_UEA_ftM_sl1751_ll48_pl0_dm128_nh8_el2_dl1_df256_expand2_dc4_fc1_ebcftode_dtTrue_cftode_cls_0": {
+      "accuracy": 0.2737642585551331
+    },
+    "classification_UEA_FaceDetection_FEDformer_UEA_ftM_sl62_ll48_pl0_dm128_nh8_el2_dl1_df256_expand2_dc4_fc1_ebtimeF_dtTrue_timeF_cls_0": {
+      "accuracy": 0.6750851305334846
+    },
+    "classification_UEA_FaceDetection_FEDformer_UEA_ftM_sl62_ll48_pl0_dm128_nh8_el2_dl1_df256_expand2_dc4_fc1_ebcftode_dtTrue_cftode_cls_0": {
+      "accuracy": 0.6597616345062429
+    },
+    "classification_UEA_Heartbeat_FEDformer_UEA_ftM_sl405_ll48_pl0_dm128_nh8_el2_dl1_df256_expand2_dc4_fc1_ebtimeF_dtTrue_timeF_cls_0": {
+      "accuracy": 0.7414634146341463
+    },
+    "classification_UEA_Heartbeat_FEDformer_UEA_ftM_sl405_ll48_pl0_dm128_nh8_el2_dl1_df256_expand2_dc4_fc1_ebcftode_dtTrue_cftode_cls_0": {
+      "accuracy": 0.7414634146341463
+    },
+    "classification_UEA_JapaneseVowels_FEDformer_UEA_ftM_sl29_ll48_pl0_dm128_nh8_el2_dl1_df256_expand2_dc4_fc1_ebtimeF_dtTrue_timeF_cls_0": {
+      "accuracy": 0.972972972972973
+    },
+    "classification_UEA_JapaneseVowels_FEDformer_UEA_ftM_sl29_ll48_pl0_dm128_nh8_el2_dl1_df256_expand2_dc4_fc1_ebcftode_dtTrue_cftode_cls_0": {
+      "accuracy": 0.9783783783783784
+    },
+    "classification_UEA_PEMS-SF_FEDformer_UEA_ftM_sl144_ll48_pl0_dm128_nh8_el2_dl1_df256_expand2_dc4_fc1_ebtimeF_dtTrue_timeF_cls_0": {
+      "accuracy": 0.8092485549132948
+    },
+    "classification_UEA_PEMS-SF_FEDformer_UEA_ftM_sl144_ll48_pl0_dm128_nh8_el2_dl1_df256_expand2_dc4_fc1_ebcftode_dtTrue_cftode_cls_0": {
+      "accuracy": 0.8208092485549133
+    },
+    "classification_UEA_EthanolConcentration_Nonstationary_Transformer_UEA_ftM_sl1751_ll48_pl0_dm128_nh8_el2_dl1_df256_expand2_dc4_fc1_ebtimeF_dtTrue_timeF_cls_0": {
+      "accuracy": 0.26996197718631176
+    },
+    "classification_UEA_EthanolConcentration_Nonstationary_Transformer_UEA_ftM_sl1751_ll48_pl0_dm128_nh8_el2_dl1_df256_expand2_dc4_fc1_ebcftode_dtTrue_cftode_cls_0": {
+      "accuracy": 0.30038022813688214
+    },
+    "classification_UEA_FaceDetection_Nonstationary_Transformer_UEA_ftM_sl62_ll48_pl0_dm128_nh8_el2_dl1_df256_expand2_dc4_fc1_ebtimeF_dtTrue_timeF_cls_0": {
+      "accuracy": 0.6722474460839954
+    },
+    "classification_UEA_FaceDetection_Nonstationary_Transformer_UEA_ftM_sl62_ll48_pl0_dm128_nh8_el2_dl1_df256_expand2_dc4_fc1_ebcftode_dtTrue_cftode_cls_0": {
+      "accuracy": 0.6722474460839954
+    },
+    "classification_UEA_Heartbeat_Nonstationary_Transformer_UEA_ftM_sl405_ll48_pl0_dm128_nh8_el2_dl1_df256_expand2_dc4_fc1_ebtimeF_dtTrue_timeF_cls_0": {
+      "accuracy": 0.7609756097560976
+    },
+    "classification_UEA_Heartbeat_Nonstationary_Transformer_UEA_ftM_sl405_ll48_pl0_dm128_nh8_el2_dl1_df256_expand2_dc4_fc1_ebcftode_dtTrue_cftode_cls_0": {
+      "accuracy": 0.8
+    },
+    "classification_UEA_JapaneseVowels_Nonstationary_Transformer_UEA_ftM_sl29_ll48_pl0_dm128_nh8_el2_dl1_df256_expand2_dc4_fc1_ebtimeF_dtTrue_timeF_cls_0": {
+      "accuracy": 0.9756756756756757
+    },
+    "classification_UEA_JapaneseVowels_Nonstationary_Transformer_UEA_ftM_sl29_ll48_pl0_dm128_nh8_el2_dl1_df256_expand2_dc4_fc1_ebcftode_dtTrue_cftode_cls_0": {
+      "accuracy": 0.981081081081081
+    },
+    "classification_UEA_PEMS-SF_Nonstationary_Transformer_UEA_ftM_sl144_ll48_pl0_dm128_nh8_el2_dl1_df256_expand2_dc4_fc1_ebtimeF_dtTrue_timeF_cls_0": {
+      "accuracy": 0.8323699421965318
+    },
+    "classification_UEA_PEMS-SF_Nonstationary_Transformer_UEA_ftM_sl144_ll48_pl0_dm128_nh8_el2_dl1_df256_expand2_dc4_fc1_ebcftode_dtTrue_cftode_cls_0": {
+      "accuracy": 0.8554913294797688
+    },
+    "classification_UEA_EthanolConcentration_Informer_UEA_ftM_sl1751_ll48_pl0_dm128_nh8_el2_dl1_df256_expand2_dc4_fc1_ebtimeF_dtTrue_timeF_cls_0": {
+      "accuracy": 0.2813688212927757
+    },
+    "classification_UEA_EthanolConcentration_Informer_UEA_ftM_sl1751_ll48_pl0_dm128_nh8_el2_dl1_df256_expand2_dc4_fc1_ebcftode_dtTrue_cftode_cls_0": {
+      "accuracy": 0.29277566539923955
+    },
+    "classification_UEA_FaceDetection_Informer_UEA_ftM_sl62_ll48_pl0_dm128_nh8_el2_dl1_df256_expand2_dc4_fc1_ebtimeF_dtTrue_timeF_cls_0": {
+      "accuracy": 0.6853007945516458
+    },
+    "classification_UEA_FaceDetection_Informer_UEA_ftM_sl62_ll48_pl0_dm128_nh8_el2_dl1_df256_expand2_dc4_fc1_ebcftode_dtTrue_cftode_cls_0": {
+      "accuracy": 0.6662883087400681
+    },
+    "classification_UEA_Heartbeat_Informer_UEA_ftM_sl405_ll48_pl0_dm128_nh8_el2_dl1_df256_expand2_dc4_fc1_ebtimeF_dtTrue_timeF_cls_0": {
+      "accuracy": 0.775609756097561
+    },
+    "classification_UEA_Heartbeat_Informer_UEA_ftM_sl405_ll48_pl0_dm128_nh8_el2_dl1_df256_expand2_dc4_fc1_ebcftode_dtTrue_cftode_cls_0": {
+      "accuracy": 0.7902439024390244
+    },
+    "classification_UEA_JapaneseVowels_Informer_UEA_ftM_sl29_ll48_pl0_dm128_nh8_el2_dl1_df256_expand2_dc4_fc1_ebtimeF_dtTrue_timeF_cls_0": {
+      "accuracy": 0.972972972972973
+    },
+    "classification_UEA_JapaneseVowels_Informer_UEA_ftM_sl29_ll48_pl0_dm128_nh8_el2_dl1_df256_expand2_dc4_fc1_ebcftode_dtTrue_cftode_cls_0": {
+      "accuracy": 0.972972972972973
+    },
+    "classification_UEA_PEMS-SF_Informer_UEA_ftM_sl144_ll48_pl0_dm128_nh8_el2_dl1_df256_expand2_dc4_fc1_ebtimeF_dtTrue_timeF_cls_0": {
+      "accuracy": 0.8323699421965318
+    },
+    "classification_UEA_PEMS-SF_Informer_UEA_ftM_sl144_ll48_pl0_dm128_nh8_el2_dl1_df256_expand2_dc4_fc1_ebcftode_dtTrue_cftode_cls_0": {
+      "accuracy": 0.8439306358381503
+    },
+    "classification_UEA_EthanolConcentration_iTransformer_UEA_ftM_sl1751_ll48_pl0_dm128_nh8_el2_dl1_df256_expand2_dc4_fc1_ebtimeF_dtTrue_timeF_cls_0": {
+      "accuracy": 0.2813688212927757
+    },
+    "classification_UEA_EthanolConcentration_iTransformer_UEA_ftM_sl1751_ll48_pl0_dm128_nh8_el2_dl1_df256_expand2_dc4_fc1_ebcftode_dtTrue_cftode_cls_0": {
+      "accuracy": 0.2813688212927757
+    },
+    "classification_UEA_FaceDetection_iTransformer_UEA_ftM_sl62_ll48_pl0_dm128_nh8_el2_dl1_df256_expand2_dc4_fc1_ebtimeF_dtTrue_timeF_cls_0": {
+      "accuracy": 0.6549375709421112
+    },
+    "classification_UEA_FaceDetection_iTransformer_UEA_ftM_sl62_ll48_pl0_dm128_nh8_el2_dl1_df256_expand2_dc4_fc1_ebcftode_dtTrue_cftode_cls_0": {
+      "accuracy": 0.6549375709421112
+    },
+    "classification_UEA_Heartbeat_iTransformer_UEA_ftM_sl405_ll48_pl0_dm128_nh8_el2_dl1_df256_expand2_dc4_fc1_ebtimeF_dtTrue_timeF_cls_0": {
+      "accuracy": 0.7707317073170732
+    },
+    "classification_UEA_Heartbeat_iTransformer_UEA_ftM_sl405_ll48_pl0_dm128_nh8_el2_dl1_df256_expand2_dc4_fc1_ebcftode_dtTrue_cftode_cls_0": {
+      "accuracy": 0.7707317073170732
+    },
+    "classification_UEA_JapaneseVowels_iTransformer_UEA_ftM_sl29_ll48_pl0_dm128_nh8_el2_dl1_df256_expand2_dc4_fc1_ebtimeF_dtTrue_timeF_cls_0": {
+      "accuracy": 0.9783783783783784
+    },
+    "classification_UEA_JapaneseVowels_iTransformer_UEA_ftM_sl29_ll48_pl0_dm128_nh8_el2_dl1_df256_expand2_dc4_fc1_ebcftode_dtTrue_cftode_cls_0": {
+      "accuracy": 0.9783783783783784
+    },
+    "classification_UEA_PEMS-SF_iTransformer_UEA_ftM_sl144_ll48_pl0_dm128_nh8_el2_dl1_df256_expand2_dc4_fc1_ebtimeF_dtTrue_timeF_cls_0": {
+      "accuracy": 0.8728323699421965
+    },
+    "classification_UEA_PEMS-SF_iTransformer_UEA_ftM_sl144_ll48_pl0_dm128_nh8_el2_dl1_df256_expand2_dc4_fc1_ebcftode_dtTrue_cftode_cls_0": {
+      "accuracy": 0.8728323699421965
+    }
+  },
+  "anomaly_detection": {
+    "anomaly_detection_SMD_anomaly_Transformer_SMD_ftM_sl100_ll0_pl0_dm128_nh8_el2_dl1_df128_expand2_dc4_fc1_ebtimeF_dtTrue_timeF_ad_0": {
+      "accuracy": 0.9781,
+      "f1": 0.712,
+      "precision": 0.7835,
+      "recall": 0.6524
+    },
+    "anomaly_detection_SMD_anomaly_Transformer_SMD_ftM_sl100_ll0_pl0_dm128_nh8_el2_dl1_df128_expand2_dc4_fc1_ebcftode_dtTrue_cftode_ad_0": {
+      "accuracy": 0.978,
+      "f1": 0.7114,
+      "precision": 0.7826,
+      "recall": 0.6521
+    },
+    "anomaly_detection_MSL_anomaly_Transformer_MSL_ftM_sl100_ll0_pl0_dm128_nh8_el2_dl1_df128_expand2_dc4_fc1_ebtimeF_dtTrue_timeF_ad_0": {
+      "accuracy": 0.8961,
+      "f1": 0.6655,
+      "precision": 0.5037,
+      "recall": 0.9803
+    },
+    "anomaly_detection_SMD_anomaly_FEDformer_SMD_ftM_sl100_ll0_pl0_dm128_nh8_el2_dl1_df128_expand2_dc4_fc1_ebtimeF_dtTrue_timeF_ad_0": {
+      "accuracy": 0.978,
+      "f1": 0.7112,
+      "precision": 0.7843,
+      "recall": 0.6506
+    },
+    "anomaly_detection_SMD_anomaly_FEDformer_SMD_ftM_sl100_ll0_pl0_dm128_nh8_el2_dl1_df128_expand2_dc4_fc1_ebcftode_dtTrue_cftode_ad_0": {
+      "accuracy": 0.9781,
+      "f1": 0.7115,
+      "precision": 0.7846,
+      "recall": 0.6509
+    },
+    "anomaly_detection_MSL_anomaly_Transformer_MSL_ftM_sl100_ll0_pl0_dm128_nh8_el2_dl1_df128_expand2_dc4_fc1_ebcftode_dtTrue_cftode_ad_0": {
+      "accuracy": 0.8986,
+      "f1": 0.6709,
+      "precision": 0.51,
+      "recall": 0.9802
+    },
+    "anomaly_detection_SMAP_anomaly_Transformer_SMAP_ftM_sl100_ll0_pl0_dm128_nh8_el2_dl1_df128_expand2_dc4_fc1_ebtimeF_dtTrue_timeF_ad_0": {
+      "accuracy": 0.8903,
+      "f1": 0.697,
+      "precision": 0.539,
+      "recall": 0.9859
+    },
+    "anomaly_detection_SMAP_anomaly_Transformer_SMAP_ftM_sl100_ll0_pl0_dm128_nh8_el2_dl1_df128_expand2_dc4_fc1_ebcftode_dtTrue_cftode_ad_0": {
+      "accuracy": 0.891,
+      "f1": 0.6983,
+      "precision": 0.5405,
+      "recall": 0.986
+    },
+    "anomaly_detection_SMD_anomaly_Autoformer_SMD_ftM_sl100_ll0_pl0_dm128_nh8_el2_dl1_df128_expand2_dc4_fc1_ebtimeF_dtTrue_timeF_ad_0": {
+      "accuracy": 0.978,
+      "f1": 0.7112,
+      "precision": 0.7843,
+      "recall": 0.6506
+    },
+    "anomaly_detection_SMD_anomaly_Autoformer_SMD_ftM_sl100_ll0_pl0_dm128_nh8_el2_dl1_df128_expand2_dc4_fc1_ebcftode_dtTrue_cftode_ad_0": {
+      "accuracy": 0.9781,
+      "f1": 0.7117,
+      "precision": 0.7845,
+      "recall": 0.6512
+    },
+    "anomaly_detection_MSL_anomaly_FEDformer_MSL_ftM_sl100_ll0_pl0_dm128_nh8_el2_dl1_df128_expand2_dc4_fc1_ebtimeF_dtTrue_timeF_ad_0": {
+      "accuracy": 0.8933,
+      "f1": 0.6376,
+      "precision": 0.4967,
+      "recall": 0.89
+    },
+    "anomaly_detection_MSL_anomaly_Autoformer_MSL_ftM_sl100_ll0_pl0_dm128_nh8_el2_dl1_df128_expand2_dc4_fc1_ebtimeF_dtTrue_timeF_ad_0": {
+      "accuracy": 0.897,
+      "f1": 0.6517,
+      "precision": 0.5065,
+      "recall": 0.9137
+    },
+    "anomaly_detection_MSL_anomaly_Autoformer_MSL_ftM_sl100_ll0_pl0_dm128_nh8_el2_dl1_df128_expand2_dc4_fc1_ebcftode_dtTrue_cftode_ad_0": {
+      "accuracy": 0.8965,
+      "f1": 0.6504,
+      "precision": 0.5053,
+      "recall": 0.9124
+    },
+    "anomaly_detection_MSL_anomaly_FEDformer_MSL_ftM_sl100_ll0_pl0_dm128_nh8_el2_dl1_df128_expand2_dc4_fc1_ebcftode_dtTrue_cftode_ad_0": {
+      "accuracy": 0.8938,
+      "f1": 0.639,
+      "precision": 0.4982,
+      "recall": 0.891
+    },
+    "anomaly_detection_SMAP_anomaly_Autoformer_SMAP_ftM_sl100_ll0_pl0_dm128_nh8_el2_dl1_df128_expand2_dc4_fc1_ebtimeF_dtTrue_timeF_ad_0": {
+      "accuracy": 0.8876,
+      "f1": 0.69,
+      "precision": 0.5331,
+      "recall": 0.9775
+    },
+    "anomaly_detection_SMAP_anomaly_Autoformer_SMAP_ftM_sl100_ll0_pl0_dm128_nh8_el2_dl1_df128_expand2_dc4_fc1_ebcftode_dtTrue_cftode_ad_0": {
+      "accuracy": 0.889,
+      "f1": 0.694,
+      "precision": 0.536,
+      "recall": 0.9844
+    },
+    "anomaly_detection_SMD_anomaly_Nonstationary_Transformer_SMD_ftM_sl100_ll0_pl0_dm128_nh8_el2_dl1_df128_expand2_dc4_fc1_ebtimeF_dtTrue_timeF_ad_0": {
+      "accuracy": 0.9874,
+      "f1": 0.8415,
+      "precision": 0.8781,
+      "recall": 0.8079
+    },
+    "anomaly_detection_SMD_anomaly_Nonstationary_Transformer_SMD_ftM_sl100_ll0_pl0_dm128_nh8_el2_dl1_df128_expand2_dc4_fc1_ebcftode_dtTrue_cftode_ad_0": {
+      "accuracy": 0.9876,
+      "f1": 0.8445,
+      "precision": 0.8797,
+      "recall": 0.8121
+    },
+    "anomaly_detection_MSL_anomaly_Nonstationary_Transformer_MSL_ftM_sl100_ll0_pl0_dm128_nh8_el2_dl1_df128_expand2_dc4_fc1_ebtimeF_dtTrue_timeF_ad_0": {
+      "accuracy": 0.8873,
+      "f1": 0.6386,
+      "precision": 0.4825,
+      "recall": 0.9443
+    },
+    "anomaly_detection_MSL_anomaly_Nonstationary_Transformer_MSL_ftM_sl100_ll0_pl0_dm128_nh8_el2_dl1_df128_expand2_dc4_fc1_ebcftode_dtTrue_cftode_ad_0": {
+      "accuracy": 0.8899,
+      "f1": 0.6453,
+      "precision": 0.4888,
+      "recall": 0.9494
+    },
+    "anomaly_detection_SMAP_anomaly_FEDformer_SMAP_ftM_sl100_ll0_pl0_dm128_nh8_el2_dl1_df128_expand2_dc4_fc1_ebtimeF_dtTrue_timeF_ad_0": {
+      "accuracy": 0.8554,
+      "f1": 0.5698,
+      "precision": 0.4601,
+      "recall": 0.7483
+    },
+    "anomaly_detection_SMD_anomaly_Informer_SMD_ftM_sl100_ll0_pl0_dm128_nh8_el2_dl1_df128_expand2_dc4_fc1_ebtimeF_dtTrue_timeF_ad_0": {
+      "accuracy": 0.978,
+      "f1": 0.7117,
+      "precision": 0.783,
+      "recall": 0.6523
+    },
+    "anomaly_detection_SMD_anomaly_Informer_SMD_ftM_sl100_ll0_pl0_dm128_nh8_el2_dl1_df128_expand2_dc4_fc1_ebcftode_dtTrue_cftode_ad_0": {
+      "accuracy": 0.978,
+      "f1": 0.7118,
+      "precision": 0.7832,
+      "recall": 0.6523
+    },
+    "anomaly_detection_MSL_anomaly_Informer_MSL_ftM_sl100_ll0_pl0_dm128_nh8_el2_dl1_df128_expand2_dc4_fc1_ebtimeF_dtTrue_timeF_ad_0": {
+      "accuracy": 0.9035,
+      "f1": 0.6803,
+      "precision": 0.5229,
+      "recall": 0.9732
+    },
+    "anomaly_detection_MSL_anomaly_Informer_MSL_ftM_sl100_ll0_pl0_dm128_nh8_el2_dl1_df128_expand2_dc4_fc1_ebcftode_dtTrue_cftode_ad_0": {
+      "accuracy": 0.9019,
+      "f1": 0.6763,
+      "precision": 0.5187,
+      "recall": 0.9713
+    },
+    "anomaly_detection_SMD_anomaly_iTransformer_SMD_ftM_sl100_ll0_pl0_dm128_nh8_el2_dl1_df128_expand2_dc4_fc1_ebtimeF_dtTrue_timeF_ad_0": {
+      "accuracy": 0.9869,
+      "f1": 0.8349,
+      "precision": 0.8756,
+      "recall": 0.7979
+    },
+    "anomaly_detection_SMD_anomaly_iTransformer_SMD_ftM_sl100_ll0_pl0_dm128_nh8_el2_dl1_df128_expand2_dc4_fc1_ebcftode_dtTrue_cftode_ad_0": {
+      "accuracy": 0.9869,
+      "f1": 0.8349,
+      "precision": 0.8756,
+      "recall": 0.7979
+    },
+    "anomaly_detection_MSL_anomaly_iTransformer_MSL_ftM_sl100_ll0_pl0_dm128_nh8_el2_dl1_df128_expand2_dc4_fc1_ebtimeF_dtTrue_timeF_ad_0": {
+      "accuracy": 0.8917,
+      "f1": 0.6438,
+      "precision": 0.4929,
+      "recall": 0.9278
+    },
+    "anomaly_detection_MSL_anomaly_iTransformer_MSL_ftM_sl100_ll0_pl0_dm128_nh8_el2_dl1_df128_expand2_dc4_fc1_ebcftode_dtTrue_cftode_ad_0": {
+      "accuracy": 0.8917,
+      "f1": 0.6438,
+      "precision": 0.4929,
+      "recall": 0.9278
+    },
+    "anomaly_detection_SMAP_anomaly_FEDformer_SMAP_ftM_sl100_ll0_pl0_dm128_nh8_el2_dl1_df128_expand2_dc4_fc1_ebcftode_dtTrue_cftode_ad_0": {
+      "accuracy": 0.8557,
+      "f1": 0.5708,
+      "precision": 0.4608,
+      "recall": 0.75
+    },
+    "anomaly_detection_SMAP_anomaly_Nonstationary_Transformer_SMAP_ftM_sl100_ll0_pl0_dm128_nh8_el2_dl1_df128_expand2_dc4_fc1_ebtimeF_dtTrue_timeF_ad_0": {
+      "accuracy": 0.8816,
+      "f1": 0.6624,
+      "precision": 0.5215,
+      "recall": 0.9073
+    },
+    "anomaly_detection_SMAP_anomaly_Nonstationary_Transformer_SMAP_ftM_sl100_ll0_pl0_dm128_nh8_el2_dl1_df128_expand2_dc4_fc1_ebcftode_dtTrue_cftode_ad_0": {
+      "accuracy": 0.8718,
+      "f1": 0.6264,
+      "precision": 0.4993,
+      "recall": 0.8402
+    },
+    "anomaly_detection_SMAP_anomaly_Informer_SMAP_ftM_sl100_ll0_pl0_dm128_nh8_el2_dl1_df128_expand2_dc4_fc1_ebtimeF_dtTrue_timeF_ad_0": {
+      "accuracy": 0.8898,
+      "f1": 0.6956,
+      "precision": 0.5378,
+      "recall": 0.9845
+    },
+    "anomaly_detection_SMAP_anomaly_Informer_SMAP_ftM_sl100_ll0_pl0_dm128_nh8_el2_dl1_df128_expand2_dc4_fc1_ebcftode_dtTrue_cftode_ad_0": {
+      "accuracy": 0.8893,
+      "f1": 0.6947,
+      "precision": 0.5368,
+      "recall": 0.9841
+    },
+    "anomaly_detection_SMAP_anomaly_iTransformer_SMAP_ftM_sl100_ll0_pl0_dm128_nh8_el2_dl1_df128_expand2_dc4_fc1_ebtimeF_dtTrue_timeF_ad_0": {
+      "accuracy": 0.8383,
+      "f1": 0.4763,
+      "precision": 0.4067,
+      "recall": 0.5747
+    },
+    "anomaly_detection_SMAP_anomaly_iTransformer_SMAP_ftM_sl100_ll0_pl0_dm128_nh8_el2_dl1_df128_expand2_dc4_fc1_ebcftode_dtTrue_cftode_ad_0": {
+      "accuracy": 0.8383,
+      "f1": 0.4763,
+      "precision": 0.4067,
+      "recall": 0.5747
+    }
+  }
+}
